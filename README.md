@@ -7,6 +7,10 @@
       ✐ᝰ feel free to sign my ata or maybe even drop a ned doodle in my gimmicks...😁
 
 
+![Things to Say to a Ned Gerblansky Fan](IMG_4060.jpeg)
+
+![I Love Ned and Jimbo](IMG_4116.jpeg)
+
 
 ![Neddy Ned Ned](./neddy%20ned%20ned.webp)
                                 
